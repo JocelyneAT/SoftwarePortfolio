@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8">
+<style>*{box-sizing:border-box}body{margin:0;width:390px;height:844px;display:flex;flex-direction:column;font:15px/1.35 -apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#111b21;background:#efeae2}
+.head{display:flex;align-items:center;gap:10px;padding:56px 14px 12px;background:#f6f5f3;border-bottom:1px solid #ddd}.back{font-size:26px;color:#0a7c66;line-height:1}.av{width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;border:1px solid #e3e3e3}.av img{width:30px}.n{font-weight:600;font-size:16px}.s{font-size:12px;color:#667781}
+.chat{flex:1;padding:14px 12px;display:flex;flex-direction:column;gap:10px;overflow:hidden}.chip{align-self:center;padding:4px 12px;background:#fff;border-radius:8px;font-size:12px;color:#54656f}.safe{align-self:center;max-width:300px;padding:7px 12px;background:#fdf4c5;border-radius:8px;font-size:12px;text-align:center;color:#54656f}
+.bubble{align-self:flex-end;max-width:300px;padding:8px 10px 6px;background:#d9fdd3;border-radius:10px 10px 2px 10px;box-shadow:0 1px 1px rgb(0 0 0/10%)}.meta{margin-top:2px;text-align:right;font-size:11px;color:#667781}.tick{color:#53bdeb}
+.bar{display:flex;align-items:flex-end;gap:8px;padding:8px 10px 26px;background:#f6f5f3}.input{flex:1;padding:9px 13px;min-height:40px;background:#fff;border-radius:20px;border:1px solid #e3e3e3;font-size:14px}.input.empty{color:#8696a0}.go{flex:none;width:42px;height:42px;border-radius:50%;background:#0a7c66;display:grid;place-items:center}</style>
+<div class="head"><span class="back">‹</span><span class="av"><img src="../../dist/projects/fivepawns/fivepawns-logo.png" alt=""></span><div><div class="n">FivePawns</div><div class="s">Business account</div></div></div>
+<div class="chat" id="chat"><span class="chip">Today</span><span class="safe">Messages are end-to-end encrypted.</span></div>
+<div class="bar"><div class="input" id="input"></div><span class="go" id="go"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M3 20.5V14l9-2-9-2V3.5L22 12 3 20.5Z"/></svg></span></div>
+<script>
+const msg = "Hi FivePawns! I have paid for my booking with QRIS and uploaded the proof.<br><br>Name: Alex<br>Table: Automatic Table 1<br>Date: Tue, 3 Nov 2026<br>Time: 10:00 – 13:00<br>Total: Rp 150.000<br><br>Please confirm, thank you!";
+const input = document.getElementById('input');
+if (location.hash === '#sent') {
+  document.getElementById('chat').insertAdjacentHTML('beforeend', `<div class="bubble">${msg}<div class="meta">12:04 <span class="tick">✓✓</span></div></div>`);
+  input.classList.add('empty'); input.textContent = 'Message';
+} else input.innerHTML = msg;
+</script>

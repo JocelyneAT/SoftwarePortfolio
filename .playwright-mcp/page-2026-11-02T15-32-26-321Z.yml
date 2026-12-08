@@ -1,0 +1,211 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f1e3]:
+    - link "Jocelyne" [ref=f1e4] [cursor=pointer]:
+      - /url: ../../index.html
+    - link "Get in touch" [ref=f1e5] [cursor=pointer]:
+      - /url: ../../index.html#contact
+  - main [ref=f1e6]:
+    - region [ref=f1e7]:
+      - link "All projects" [ref=f1e9] [cursor=pointer]:
+        - /url: ../../index.html#work
+        - generic [aria-hidden] [ref=f1e10]: ←
+        - text: All projects
+      - paragraph [ref=f1e11]: Kitchin
+      - paragraph [ref=f1e12]: Mobile app · UI/UX & HCI research
+      - heading "Know what you have. Cook with care. Give with heart." [level=1] [ref=f1e13]:
+        - text: Know what you have.
+        - emphasis [ref=f1e14]:
+          - text: Cook with care.
+          - generic [ref=f1e15]: Give with heart.
+      - paragraph [ref=f1e16]: A smart-fridge companion that tracks expiry dates, suggests recipes from what you already have, and helps you give food to food banks and orphanages before it goes to waste.
+      - list [ref=f1e17]:
+        - listitem [ref=f1e18]: CourseHuman Computer Interaction (HCI)
+        - listitem [ref=f1e19]: ToolsFigma
+        - listitem [ref=f1e20]: ProjectTeam
+        - listitem [ref=f1e21]: Tested with24 participants
+    - region [ref=f1e22]:
+      - generic [ref=f1e23]:
+        - heading "Kitchin in motion" [level=2] [ref=f1e24]
+        - paragraph [ref=f1e25]: Everything in one place
+        - paragraph [ref=f1e26]: Groceries, the fridge, recipes and charity all start from home.
+        - list "Walkthrough steps" [ref=f1e27]:
+          - listitem [ref=f1e28]:
+            - 'button "Step 1: Everything in one place" [ref=f1e29] [cursor=pointer]'
+          - listitem [ref=f1e30]:
+            - 'button "Step 2: Find something to cook" [ref=f1e31] [cursor=pointer]'
+          - listitem [ref=f1e32]:
+            - 'button "Step 3: Check what you already have" [ref=f1e33] [cursor=pointer]'
+          - listitem [ref=f1e34]:
+            - 'button "Step 4: Spot what’s about to expire" [ref=f1e35] [cursor=pointer]'
+          - listitem [ref=f1e36]:
+            - 'button "Step 5: Send it to a food bank" [ref=f1e37] [cursor=pointer]'
+          - listitem [ref=f1e38]:
+            - 'button "Step 6: Or buy what they need" [ref=f1e39] [cursor=pointer]'
+        - button "Pause" [ref=f1e40] [cursor=pointer]
+    - region [ref=f1e45]:
+      - paragraph [ref=f1e46]: 01 · The problem
+      - heading [level=2] [ref=f1e47]:
+        - text: Good food,
+        - emphasis [ref=f1e48]: quietly wasted.
+      - paragraph [ref=f1e49]: Busy households buy food with the best intentions. Then life happens, and a lot of it never gets eaten.
+      - list [ref=f1e50]:
+        - listitem [ref=f1e51]:
+          - text: "01"
+          - heading "Food expires unnoticed" [level=3] [ref=f1e52]
+          - paragraph [ref=f1e53]: Items get pushed to the back of the fridge and forgotten until they have gone off.
+        - listitem [ref=f1e54]:
+          - text: "02"
+          - heading "\"What do I cook with this?\"" [level=3] [ref=f1e55]
+          - paragraph [ref=f1e56]: Leftover ingredients go unused because it is hard to think of a meal that fits what is left.
+        - listitem [ref=f1e57]:
+          - text: "03"
+          - heading "Shopping without seeing" [level=3] [ref=f1e58]
+          - paragraph [ref=f1e59]: Without knowing what is at home, it is easy to buy things twice or forget what is missing.
+        - listitem [ref=f1e60]:
+          - text: "04"
+          - heading "Nowhere for spare food to go" [level=3] [ref=f1e61]
+          - paragraph [ref=f1e62]: Sealed food a family will not finish often ends up in the bin instead of with people who need it.
+    - region [ref=f1e63]:
+      - paragraph [ref=f1e64]: 02 · Who it's for
+      - heading [level=2] [ref=f1e65]:
+        - text: Meet
+        - emphasis [ref=f1e66]: Maria.
+      - generic [ref=f1e67]:
+        - generic [ref=f1e69]:
+          - paragraph [ref=f1e70]: Maria Paige
+          - paragraph [ref=f1e71]: 38 · Full-time housewife · Mom of 3 · London
+        - blockquote [ref=f1e72]: "\"If I can see what I need, what I have, and get it delivered, that would change everything.\""
+        - generic [ref=f1e73]:
+          - paragraph [ref=f1e74]: Goals and needs
+          - list [ref=f1e75]:
+            - listitem [ref=f1e76]: Organise and track fridge items
+            - listitem [ref=f1e77]: Reduce food waste
+            - listitem [ref=f1e78]: Find cooking ideas from what's available
+            - listitem [ref=f1e79]: Cut the budget and find affordable products
+            - listitem [ref=f1e80]: Track deliveries in real time
+            - listitem [ref=f1e81]: Help others in need
+    - region [ref=f1e82]:
+      - paragraph [ref=f1e83]: 03 · How Kitchin helps
+      - heading [level=2] [ref=f1e84]:
+        - text: Three habits,
+        - emphasis [ref=f1e85]: one app.
+      - article [ref=f1e86]:
+        - 'img "Charity screen listing fridge items expiring soon: Greek yogurt in 1 day, milk in 3 days, crackers in 6 days" [ref=f1e88]'
+        - generic [ref=f1e89]:
+          - heading "Know what's about to expire" [level=3] [ref=f1e90]
+          - paragraph [ref=f1e91]: Connect your smart fridge by scanning its QR code. Every item is tracked by name, category and expiry date, and anything new can be added by scanning its barcode or typing it in. Items close to their date are flagged, so nothing gets forgotten.
+          - list [ref=f1e92]:
+            - listitem [ref=f1e93]:
+              - generic [ref=f1e94]: Error prevention
+              - text: Set fields for name, category, expiry date and quantity cut down on mistakes.
+            - listitem [ref=f1e95]:
+              - generic [ref=f1e96]: Recognition over recall
+              - text: Scanning, product photos and category filters mean people recognise items instead of remembering them.
+      - article [ref=f1e97]:
+        - generic [ref=f1e98]:
+          - img "Recipes screen with cuisine and difficulty filters and recommendations" [ref=f1e99]
+          - img "Arrabbiata Penne recipe showing available ingredients and one missing item" [ref=f1e100]
+        - generic [ref=f1e101]:
+          - heading "Cook with what you already have" [level=3] [ref=f1e102]
+          - paragraph [ref=f1e103]: Recipes are recommended from the ingredients in your fridge. Filter by cuisine and difficulty, then see at a glance which ingredients you have and which are missing, with clear cooking steps to follow.
+          - list [ref=f1e104]:
+            - listitem [ref=f1e105]:
+              - generic [ref=f1e106]: Match with the real world
+              - text: Familiar food categories, cuisines and photos make choosing a dish feel natural.
+      - article [ref=f1e107]:
+        - generic [ref=f1e108]:
+          - img "Donating fridge items to Hope FoodBank, with delivery options" [ref=f1e109]
+          - img "Hope Orphanage page listing needed items to buy and donate" [ref=f1e110]
+        - generic [ref=f1e111]:
+          - heading "Give it to someone who needs it" [level=3] [ref=f1e112]
+          - paragraph [ref=f1e113]: Tap From Fridge to donate sealed food to the nearest food bank. Tap Browse Items to buy what a food bank or orphanage needs most. At checkout, Round up to donate turns small change into a donation.
+          - list [ref=f1e114]:
+            - listitem [ref=f1e115]:
+              - generic [ref=f1e116]: Consistency
+              - text: Buttons share the same shapes and colours across the flow.
+            - listitem [ref=f1e117]:
+              - generic [ref=f1e118]: Efficiency
+              - text: Donating follows one short, simple path.
+            - listitem [ref=f1e119]:
+              - generic [ref=f1e120]: Feedback
+              - text: The next screen confirms the chosen items, so people know it worked.
+    - region [ref=f1e121]:
+      - paragraph [ref=f1e122]: 04 · Testing it
+      - heading [level=2] [ref=f1e123]:
+        - text: Putting it in
+        - emphasis [ref=f1e124]: people's hands.
+      - generic [ref=f1e125]:
+        - generic [ref=f1e126]:
+          - heading "How I tested" [level=3] [ref=f1e127]
+          - generic [ref=f1e128]:
+            - generic [ref=f1e129]:
+              - term [ref=f1e130]: Participants
+              - definition [ref=f1e131]: 24 Digital Media Technology and Software Engineering students
+            - generic [ref=f1e132]:
+              - term [ref=f1e133]: Age
+              - definition [ref=f1e134]: 18 to 23
+            - generic [ref=f1e135]:
+              - term [ref=f1e136]: Study
+              - definition [ref=f1e137]: Quantitative, using the System Usability Scale (SUS)
+            - generic [ref=f1e138]:
+              - term [ref=f1e139]: Setup
+              - definition [ref=f1e140]: Laptop, phone or tablet, consent form, Figma prototype and Google Forms questionnaire
+          - list [ref=f1e141]:
+            - listitem [ref=f1e142]: UI design review
+            - listitem [ref=f1e143]: Prototype testing
+            - listitem [ref=f1e144]: Questionnaire & feedback
+          - paragraph [ref=f1e145]: Tasks people completed
+          - list [ref=f1e146]:
+            - listitem [ref=f1e147]: Connect a smart fridge to the app
+            - listitem [ref=f1e148]: Buy groceries, from browsing to checkout and delivery tracking
+            - listitem [ref=f1e149]: Donate expiring food, or round up a bill for charity
+            - listitem [ref=f1e150]: Edit their profile
+        - generic [ref=f1e151]:
+          - paragraph [ref=f1e152]: Overall usability score
+          - paragraph [ref=f1e153]:
+            - generic [ref=f1e154]: "85.4"
+            - generic [ref=f1e155]: / 100
+          - paragraph [ref=f1e156]: Excellent usability with high satisfaction. The usual SUS average is around 68.
+          - 'figure "Participants by SUS score: 3 below 60, 1 from 60 to 70, 4 from 70 to 80, 7 from 80 to 90, 9 above 90" [ref=f1e157]':
+            - generic [ref=f1e158]:
+              - generic [ref=f1e159]: "3"
+              - generic [ref=f1e161]: <60
+            - generic [ref=f1e162]:
+              - generic [ref=f1e163]: "1"
+              - generic [ref=f1e165]: 60–70
+            - generic [ref=f1e166]:
+              - generic [ref=f1e167]: "4"
+              - generic [ref=f1e169]: 70–80
+            - generic [ref=f1e170]:
+              - generic [ref=f1e171]: "7"
+              - generic [ref=f1e173]: 80–90
+            - generic [ref=f1e174]:
+              - generic [ref=f1e175]: "9"
+              - generic [ref=f1e177]: ">90"
+            - generic [ref=f1e178]: Participants by score
+    - region [ref=f1e179]:
+      - heading [level=2] [ref=f1e181]:
+        - text: Try it
+        - emphasis [ref=f1e182]: yourself.
+      - paragraph [ref=f1e183]: Click through the full prototype, from the welcome screen to every connected flow.
+      - generic [ref=f1e184]:
+        - link "Open the Figma prototype ↗" [ref=f1e185] [cursor=pointer]:
+          - /url: https://www.figma.com/proto/Q5gTXsWb1tPzoU5ZLWw5bB/HCI-Prototype?node-id=0-1&starting-point-node-id=149%3A87&scaling=scale-down
+        - link "See the research poster" [ref=f1e186] [cursor=pointer]:
+          - /url: research-poster.png
+      - link "Back to all projects" [ref=f1e187] [cursor=pointer]:
+        - /url: ../../index.html#work
+        - generic [aria-hidden] [ref=f1e188]: ←
+        - text: Back to all projects
+  - contentinfo [ref=f1e189]:
+    - paragraph [ref=f1e190]: Jocelyne
+    - navigation "Social" [ref=f1e191]:
+      - link "LinkedIn" [ref=f1e192] [cursor=pointer]:
+        - /url: "#"
+      - link "Dribbble" [ref=f1e193] [cursor=pointer]:
+        - /url: "#"
+      - link "Behance" [ref=f1e194] [cursor=pointer]:
+        - /url: "#"
+    - paragraph [ref=f1e195]: © 2026 Jocelyne

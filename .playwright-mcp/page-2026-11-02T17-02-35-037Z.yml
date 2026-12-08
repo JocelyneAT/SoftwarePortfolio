@@ -1,0 +1,162 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - link "Jocelyne" [ref=e4] [cursor=pointer]:
+      - /url: ../../index.html
+    - navigation "Main" [ref=e5]:
+      - link "Projects" [ref=e6] [cursor=pointer]:
+        - /url: ../../index.html#work
+      - link "About" [ref=e7] [cursor=pointer]:
+        - /url: ../../index.html#about
+    - link "Get in touch" [ref=e8] [cursor=pointer]:
+      - /url: ../../index.html#contact
+  - main [ref=e9]:
+    - region [ref=e10]:
+      - link "FivePawns website" [ref=e12] [cursor=pointer]:
+        - /url: ../fivepawns/
+        - generic [aria-hidden] [ref=e13]: ←
+        - text: FivePawns website
+      - paragraph [ref=e14]: FivePawns admin
+      - paragraph [ref=e15]: Admin dashboard · Laptop and phone
+      - heading [level=1] [ref=e16]:
+        - text: Every booking.
+        - emphasis [ref=e17]: One dashboard.
+      - paragraph [ref=e18]: The staff side of FivePawns. Every booking made on the website lands here, so the team can run the day from a laptop or a phone.
+      - list [ref=e19]:
+        - listitem [ref=e20]: ProjectIndividual
+        - listitem [ref=e21]: RoleDesign and development
+        - listitem [ref=e22]: ToolsReact · Firebase
+        - listitem [ref=e23]: Used byStaff and owner
+    - region [ref=e24]:
+      - generic [ref=e25]:
+        - heading "The admin dashboard in motion" [level=2] [ref=e26]
+        - paragraph [ref=e27]: The day at a glance
+        - paragraph [ref=e28]: Bookings, hours in use, money paid and money still owed, for any day.
+        - list "Walkthrough steps" [ref=e29]:
+          - listitem [ref=e30]:
+            - 'button "Step 1: The day at a glance" [ref=e31] [cursor=pointer]'
+          - listitem [ref=e32]:
+            - 'button "Step 2: Every table, live" [ref=e33] [cursor=pointer]'
+          - listitem [ref=e34]:
+            - 'button "Step 3: Payments to check" [ref=e35] [cursor=pointer]'
+          - listitem [ref=e36]:
+            - 'button "Step 4: Customer feedback" [ref=e37] [cursor=pointer]'
+          - listitem [ref=e38]:
+            - 'button "Step 5: Owner settings" [ref=e39] [cursor=pointer]'
+        - button "Pause" [ref=e40] [cursor=pointer]
+        - paragraph [ref=e41]: The real dashboard is private, so these screens use sample data. It's in Indonesian, for the team who use it.
+    - region [ref=e52]:
+      - paragraph [ref=e53]: 01 · Why it matters
+      - heading [level=2] [ref=e54]:
+        - text: From notes by hand
+        - emphasis [ref=e55]: to one live view.
+      - list [ref=e56]:
+        - listitem [ref=e57]:
+          - heading "For staff" [level=3] [ref=e58]
+          - paragraph [ref=e59]:
+            - generic [ref=e60]: Before
+            - text: Record every booking by hand.
+          - paragraph [ref=e61]:
+            - generic [ref=e62]: Now
+            - text: Each booking from the website appears in the schedule by itself.
+        - listitem [ref=e63]:
+          - heading "For the owner" [level=3] [ref=e64]
+          - paragraph [ref=e65]:
+            - generic [ref=e66]: Before
+            - text: Change the site by asking a developer.
+          - paragraph [ref=e67]:
+            - generic [ref=e68]: Now
+            - text: Update prices, tables, opening hours and promos from the dashboard.
+    - region [ref=e69]:
+      - paragraph [ref=e70]: 02 · The schedule
+      - heading [level=2] [ref=e71]:
+        - text: Every table,
+        - emphasis [ref=e72]: every hour.
+      - paragraph [ref=e73]: Each table gets a row and each hour a column, so gaps and clashes are easy to spot. Colours show which bookings are paid, due at the counter, waiting for a check or finished.
+      - img "Schedule with daily totals and a timeline of bookings across tables and hours" [ref=e76]
+      - list [ref=e77]:
+        - listitem [ref=e78]:
+          - generic [ref=e79]: Today's numbers
+          - text: Bookings, hours in use, money paid and money still owed sit at the top.
+        - listitem [ref=e80]:
+          - generic [ref=e81]: Who's playing now
+          - text: A live strip shows which tables are in use and which are free.
+        - listitem [ref=e82]:
+          - generic [ref=e83]: Take it away
+          - text: Open any booking for its details, or download the day's list as a CSV.
+    - region [ref=e84]:
+      - paragraph [ref=e85]: 03 · Live tables
+      - heading [level=2] [ref=e86]:
+        - text: Know when
+        - emphasis [ref=e87]: time is up.
+      - paragraph [ref=e88]: Every table has a countdown to the end of its booking, so staff know when to stop a game without checking the list.
+      - img "Table monitor with a countdown for each table, in blue, orange and red" [ref=e91]
+      - list [ref=e92]:
+        - listitem [ref=e93]:
+          - generic [ref=e94]: Blue
+          - text: The game is running and there's plenty of time left.
+        - listitem [ref=e95]:
+          - generic [ref=e96]: Orange
+          - text: Ten minutes left, with the next booking shown beside it.
+        - listitem [ref=e97]:
+          - generic [ref=e98]: Red
+          - text: Time's up, and the timer counts the overtime.
+    - region [ref=e99]:
+      - paragraph [ref=e100]: 04 · Payments
+      - heading [level=2] [ref=e101]:
+        - text: Check the proof.
+        - emphasis [ref=e102]: Confirm the table.
+      - article [ref=e103]:
+        - figure "A new proof to check" [ref=e105]:
+          - button "Pause" [ref=e111] [cursor=pointer]
+        - generic [ref=e112]:
+          - heading "From proof to paid in two taps" [level=3] [ref=e113]
+          - paragraph [ref=e114]: When a customer uploads a QRIS payment, it waits here. Staff open the proof, compare the amount with the payment received, then approve or reject it.
+          - list [ref=e115]:
+            - listitem [ref=e116]:
+              - generic [ref=e117]: Reject with a reason
+              - text: A rejected payment goes back to the customer with a note explaining why.
+            - listitem [ref=e118]:
+              - generic [ref=e119]: Tables don't stay stuck
+              - text: Bookings with no proof after 30 minutes cancel themselves, so the table is free again.
+            - listitem [ref=e120]:
+              - generic [ref=e121]: Everything updates
+              - text: Once approved, the booking shows as paid in the schedule.
+    - region [ref=e122]:
+      - paragraph [ref=e123]: 05 · Feedback and settings
+      - heading [level=2] [ref=e124]:
+        - text: Hear customers.
+        - emphasis [ref=e125]: Run the business.
+      - generic [ref=e126]:
+        - img "Customer feedback list with star ratings and a filter" [ref=e129]
+        - img "Settings page with promo details and venue information" [ref=e132]
+      - list [ref=e133]:
+        - listitem [ref=e134]:
+          - generic [ref=e135]: Feedback in one place
+          - text: Messages from the website, with an average rating and a filter by stars.
+        - listitem [ref=e136]:
+          - generic [ref=e137]: Owner settings
+          - text: Venue details, opening hours, tables, prices, promos, QRIS and the words on the website.
+        - listitem [ref=e138]:
+          - generic [ref=e139]: Two levels of access
+          - text: Only owners see settings. Staff get what they need for the day, and access can be removed at any time.
+    - region [ref=e140]:
+      - heading [level=2] [ref=e142]:
+        - text: Now see
+        - emphasis [ref=e143]: the customer side.
+      - paragraph [ref=e144]: The website these bookings come from, with table booking and a mahjong calculator.
+      - generic [ref=e145]:
+        - link "See the website case study →" [ref=e146] [cursor=pointer]:
+          - /url: ../fivepawns/
+        - link "Visit FivePawns ↗" [ref=e147] [cursor=pointer]:
+          - /url: https://fivepawns-2c7d7.web.app/
+      - link "Back to all projects" [ref=e148] [cursor=pointer]:
+        - /url: ../../index.html#work
+        - generic [aria-hidden] [ref=e149]: ←
+        - text: Back to all projects
+  - contentinfo [ref=e150]:
+    - paragraph [ref=e151]: Jocelyne
+    - link "Get in touch ↗" [ref=e152] [cursor=pointer]:
+      - /url: ../../index.html#contact
+    - paragraph [ref=e153]: © 2026 Jocelyne

@@ -1,0 +1,199 @@
+- generic [active] [ref=f3e1]:
+  - link "Skip to content" [ref=f3e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f3e3]:
+    - link "Jocelyne" [ref=f3e4] [cursor=pointer]:
+      - /url: ../../index.html
+    - navigation "Main" [ref=f3e5]:
+      - link "Projects" [ref=f3e6] [cursor=pointer]:
+        - /url: ../../index.html#work
+      - link "About" [ref=f3e7] [cursor=pointer]:
+        - /url: ../../index.html#about
+    - link "Get in touch" [ref=f3e8] [cursor=pointer]:
+      - /url: ../../index.html#contact
+  - main [ref=f3e9]:
+    - region [ref=f3e10]:
+      - link "All projects" [ref=f3e12] [cursor=pointer]:
+        - /url: ../../index.html#work
+        - generic [aria-hidden] [ref=f3e13]: ←
+        - text: All projects
+      - paragraph [ref=f3e14]: Codu
+      - paragraph [ref=f3e15]: Android app · Gamified coding education
+      - heading [level=1] [ref=f3e16]:
+        - text: Learn to code.
+        - emphasis [ref=f3e17]: Play to progress.
+      - paragraph [ref=f3e18]: A beginner-friendly coding app that turns practice into levels, rewards and quiz duels. Learn Python, C++, JavaScript or Java, then put your skills to the test against a friend.
+      - list [ref=f3e19]:
+        - listitem [ref=f3e20]: CourseMobile App System Design
+        - listitem [ref=f3e21]: ToolsFigma · Flutter · Firebase
+        - listitem [ref=f3e22]: ProjectTeam
+    - region [ref=f3e23]:
+      - generic [ref=f3e24]:
+        - heading "Codu in motion" [level=2] [ref=f3e25]
+        - paragraph [ref=f3e26]: Start with a language
+        - paragraph [ref=f3e27]: Pick Python, C++, JavaScript or Java and carry on where you left off.
+        - list "Walkthrough steps" [ref=f3e28]:
+          - listitem [ref=f3e29]:
+            - 'button "Step 1: Start with a language" [ref=f3e30] [cursor=pointer]'
+          - listitem [ref=f3e31]:
+            - 'button "Step 2: Follow the path" [ref=f3e32] [cursor=pointer]'
+          - listitem [ref=f3e33]:
+            - 'button "Step 3: Earn your stars" [ref=f3e34] [cursor=pointer]'
+          - listitem [ref=f3e35]:
+            - 'button "Step 4: Collect rewards" [ref=f3e36] [cursor=pointer]'
+          - listitem [ref=f3e37]:
+            - 'button "Step 5: Find a rival" [ref=f3e38] [cursor=pointer]'
+          - listitem [ref=f3e39]:
+            - 'button "Step 6: Duel in real time" [ref=f3e40] [cursor=pointer]'
+          - listitem [ref=f3e41]:
+            - 'button "Step 7: Climb the leaderboard" [ref=f3e42] [cursor=pointer]'
+          - listitem [ref=f3e43]:
+            - 'button "Step 8: Track your progress" [ref=f3e44] [cursor=pointer]'
+          - listitem [ref=f3e45]:
+            - 'button "Step 9: Ask for help any time" [ref=f3e46] [cursor=pointer]'
+          - listitem [ref=f3e47]:
+            - 'button "Step 10: Get answers fast" [ref=f3e48] [cursor=pointer]'
+        - button "Pause" [ref=f3e49] [cursor=pointer]
+    - region [ref=f3e54]:
+      - paragraph [ref=f3e55]: 01 · Why Codu
+      - heading [level=2] [ref=f3e56]:
+        - text: Coding is hard.
+        - emphasis [ref=f3e57]: Games help.
+      - paragraph [ref=f3e58]: "Learning to code can feel intimidating: unfamiliar words, no clear next step, and little sense of progress. Gamified learning has become popular because levels, streaks and rewards turn practice into something you want to come back to. Codu brings that to programming, and adds real-time duels so you can test what you've learned against someone else."
+      - list [ref=f3e59]:
+        - listitem [ref=f3e60]:
+          - text: "01"
+          - heading "Gamified learning" [level=3] [ref=f3e61]
+          - paragraph [ref=f3e62]: Levels, hearts, stars and streaks make every lesson feel like a game, not homework.
+        - listitem [ref=f3e63]:
+          - text: "02"
+          - heading "Duel mode" [level=3] [ref=f3e64]
+          - paragraph [ref=f3e65]: Compete in real-time programming quizzes, with points based on speed and accuracy.
+        - listitem [ref=f3e66]:
+          - text: "03"
+          - heading "Beginner friendly" [level=3] [ref=f3e67]
+          - paragraph [ref=f3e68]: Simple lessons in Python, C++, JavaScript and Java, with difficulty that rises fairly.
+        - listitem [ref=f3e69]:
+          - text: "04"
+          - heading "Better with friends" [level=3] [ref=f3e70]
+          - paragraph [ref=f3e71]: Add friends, challenge them and compare trophies on the leaderboard.
+    - region [ref=f3e72]:
+      - paragraph [ref=f3e73]: 02 · Getting started
+      - heading [level=2] [ref=f3e74]:
+        - text: From sign-up
+        - emphasis [ref=f3e75]: to first lesson.
+      - article [ref=f3e76]:
+        - figure "Create an account" [ref=f3e78]:
+          - button "Pause" [ref=f3e83] [cursor=pointer]
+        - generic [ref=f3e84]:
+          - heading "Join in a few taps" [level=3] [ref=f3e85]
+          - paragraph [ref=f3e86]: Register with an email address, or use a Google or Facebook account. A 6-digit code verifies the email, then you choose the character that represents you. Forgot your password? The app emails a link to reset it.
+    - region [ref=f3e87]:
+      - paragraph [ref=f3e88]: 03 · The mascot
+      - heading [level=2] [ref=f3e89]:
+        - text: A friendly face
+        - emphasis [ref=f3e90]: at every step.
+      - article [ref=f3e91]:
+        - generic [ref=f3e92]:
+          - img "The mascot reassuring a user on the forgot password screen" [ref=f3e93]
+          - img "The mascot offering help on the home screen" [ref=f3e94]
+          - img "The mascot as a 404 screen when a level is lost" [ref=f3e95]
+        - generic [ref=f3e96]:
+          - heading "Keeps it warm, not intimidating" [level=3] [ref=f3e97]
+          - paragraph [ref=f3e98]: A little robot makes Codu feel welcoming for beginners. It says welcome back when you log in, reassures you when you forget your password, offers help on the home screen, and turns a lost level into a playful 404 instead of a harsh failure.
+    - region [ref=f3e99]:
+      - paragraph [ref=f3e100]: 04 · Learning
+      - heading [level=2] [ref=f3e101]:
+        - text: Small lessons.
+        - emphasis [ref=f3e102]: Visible progress.
+      - article [ref=f3e103]:
+        - generic [ref=f3e104]:
+          - img "Home screen with subjects and learning history" [ref=f3e105]
+          - img "Winding level path with stars and locked levels" [ref=f3e106]
+        - generic [ref=f3e107]:
+          - heading "Follow a path, one level at a time" [level=3] [ref=f3e108]
+          - paragraph [ref=f3e109]: Pick a language on the home screen, then work along a path that shows your progress and the stars you've earned. An assessment every 5 levels asks you to write code from scratch.
+      - article [ref=f3e110]:
+        - generic [ref=f3e111]:
+          - 'img "Lesson question: arrange code blocks to print Hello, World" [ref=f3e112]'
+          - img "Wrong answer feedback, with the mascot and one heart lost" [ref=f3e113]
+        - generic [ref=f3e114]:
+          - heading "Practise with hearts on the line" [level=3] [ref=f3e115]
+          - paragraph [ref=f3e116]: Questions are short and interactive. A wrong answer costs a heart and shows what went wrong, and running out of hearts ends the attempt, so every answer counts.
+      - article [ref=f3e117]:
+        - generic [ref=f3e118]:
+          - img "Level complete screen with stars, streak and rewards" [ref=f3e119]
+          - img "New badge earned screen" [ref=f3e120]
+        - generic [ref=f3e121]:
+          - heading "Stars, streaks and badges" [level=3] [ref=f3e122]
+          - paragraph [ref=f3e123]: Finish a level to earn up to 3 stars, based on the hearts you have left. Completing a level each day builds your streak, and hidden missions unlock badges to collect on your profile.
+    - region [ref=f3e124]:
+      - paragraph [ref=f3e125]: 05 · Duel mode
+      - heading [level=2] [ref=f3e126]:
+        - text: Learn together.
+        - emphasis [ref=f3e127]: Play to win.
+      - paragraph [ref=f3e128]: Choose a language and Codu finds an opponent with a similar number of trophies, or challenge a friend directly. Both players answer programming questions, and speed and accuracy decide the points.
+      - generic [ref=f3e129]:
+        - img "Match selection with a chosen subject" [ref=f3e130]
+        - 'img "Match found: two players with similar trophies" [ref=f3e131]'
+        - img "Duel question with both players’ scores" [ref=f3e132]
+        - img "Battle result with trophies, time and accuracy" [ref=f3e133]
+    - region [ref=f3e134]:
+      - paragraph [ref=f3e135]: 06 · Friends and support
+      - heading [level=2] [ref=f3e136]:
+        - text: Better together.
+        - emphasis [ref=f3e137]: Help on hand.
+      - article [ref=f3e138]:
+        - figure "See your profile" [ref=f3e140]:
+          - button "Pause" [ref=f3e145] [cursor=pointer]
+        - generic [ref=f3e146]:
+          - heading "Add friends, then challenge them" [level=3] [ref=f3e147]
+          - paragraph [ref=f3e148]: Your profile shows your streak, trophies and badges. Open your Friend List to see friends and challenge them to a duel, or tap Add to find someone new and send a request.
+      - article [ref=f3e149]:
+        - img "Leaderboard with podium, Global and Friends tabs" [ref=f3e151]
+        - generic [ref=f3e152]:
+          - heading "Climb the leaderboard" [level=3] [ref=f3e153]
+          - paragraph [ref=f3e154]: Winning duels earns trophies. Global and Friends leaderboards show who's on top, whether that's the whole app or just your group.
+      - article [ref=f3e155]:
+        - img "Help Center chatbot with frequently asked questions" [ref=f3e157]
+        - generic [ref=f3e158]:
+          - heading "A chatbot for quick help" [level=3] [ref=f3e159]
+          - paragraph [ref=f3e160]: In the Help Center, type a question or pick one from the FAQ list. The chatbot answers, so you can get unstuck and carry on.
+    - region [ref=f3e161]:
+      - paragraph [ref=f3e162]: 07 · My contribution
+      - generic [ref=f3e163]:
+        - heading [level=2] [ref=f3e164]:
+          - text: My part in
+          - emphasis [ref=f3e165]: the project.
+        - paragraph [ref=f3e166]: I worked on the UI for character selection, the level path, level win and lose states, badge rewards, match found, duel battle, leaderboard, Add Friend and Help Center. I also wrote the UI Design and CRUD sections of our report.
+      - list [ref=f3e167]:
+        - listitem [ref=f3e168]:
+          - generic [ref=f3e169]: A four-person team project
+          - text: My teammates contributed authentication screens, home and profile screens, questions, settings, navigation implementation and Firebase setup. Add Friend UI was a shared contribution.
+        - listitem [ref=f3e170]:
+          - generic [ref=f3e171]: Welcoming, game-inspired UI
+          - text: Friendly characters, colourful subjects and visible rewards carry the learning theme through the app.
+        - listitem [ref=f3e172]:
+          - generic [ref=f3e173]: Design and implementation
+          - text: The interface was designed in Figma and developed as a Flutter app with Firebase-backed account and friend features.
+    - region [ref=f3e174]:
+      - heading [level=2] [ref=f3e176]:
+        - text: Try it
+        - emphasis [ref=f3e177]: yourself.
+      - paragraph [ref=f3e178]: Explore the Codu screens in Figma, read the project report, or get the Android app build from Google Drive.
+      - generic [ref=f3e179]:
+        - link "Open Figma file ↗" [ref=f3e180] [cursor=pointer]:
+          - /url: https://www.figma.com/design/wGRdOhliRfaYjDKQTLS03p/Untitled?node-id=0-1
+        - link "See report" [ref=f3e181] [cursor=pointer]:
+          - /url: codu_report.pdf
+      - link "Download Android app ↗" [ref=f3e182] [cursor=pointer]:
+        - /url: https://drive.google.com/drive/folders/1A-wQCBJpWgmEK-AQSPU6kkjQrGDV34lJ
+      - link "Back to all projects" [ref=f3e183] [cursor=pointer]:
+        - /url: ../../index.html#work
+        - generic [aria-hidden] [ref=f3e184]: ←
+        - text: Back to all projects
+  - contentinfo [ref=f3e185]:
+    - paragraph [ref=f3e186]: Jocelyne
+    - link "Get in touch ↗" [ref=f3e187] [cursor=pointer]:
+      - /url: ../../index.html#contact
+    - paragraph [ref=f3e188]: © 2026 Jocelyne

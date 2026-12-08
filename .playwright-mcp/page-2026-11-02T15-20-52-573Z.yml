@@ -1,0 +1,74 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f1e3]:
+    - link "Jocelyne" [ref=f1e4] [cursor=pointer]:
+      - /url: ../../index.html
+    - navigation "Main" [ref=f1e5]:
+      - link "Projects" [ref=f1e6] [cursor=pointer]:
+        - /url: ../../index.html#work
+      - link "About" [ref=f1e7] [cursor=pointer]:
+        - /url: ../../index.html#about
+    - link "Get in touch" [ref=f1e8] [cursor=pointer]:
+      - /url: ../../index.html#contact
+  - main [ref=f1e9]:
+    - generic [ref=f1e10]:
+      - link "Back to the doors" [ref=f1e11] [cursor=pointer]:
+        - /url: ../../index.html#work
+        - generic [aria-hidden] [ref=f1e12]: ←
+        - text: Back to the doors
+      - heading [level=1] [ref=f1e13]:
+        - text: Mobile
+        - emphasis [ref=f1e14]: apps
+      - paragraph [ref=f1e15]: Three apps, from the problem and the flows to the final screens. Open one to see the full case study.
+    - region "Apps" [ref=f1e16]:
+      - article [ref=f1e17]:
+        - generic [ref=f1e18]:
+          - paragraph [ref=f1e19]:
+            - generic [ref=f1e20]: Mobile app · Team project
+          - heading "Kitchin" [level=2] [ref=f1e21]
+          - paragraph [ref=f1e22]: Know what you have. Cook with care. Give with heart.
+          - paragraph [ref=f1e23]: A smart-fridge companion that tracks expiry dates, suggests recipes from what you already have, and helps you give food to food banks and orphanages before it goes to waste.
+          - list [ref=f1e24]:
+            - listitem [ref=f1e25]: Expiry tracking
+            - listitem [ref=f1e26]: Recipes
+            - listitem [ref=f1e27]: Donations
+            - listitem [ref=f1e28]: SUS score 85.4
+          - link "View case study" [ref=f1e29] [cursor=pointer]:
+            - /url: ../kitchin/
+      - article [ref=f1e32]:
+        - generic [ref=f1e33]:
+          - paragraph [ref=f1e34]:
+            - generic [ref=f1e35]: Mobile app · Individual project
+          - heading "BestRate" [level=2] [ref=f1e36]
+          - paragraph [ref=f1e37]: Compare exchange rates and fees in one place.
+          - paragraph [ref=f1e38]: A currency comparison app concept that brings provider rates and fees together, with target-rate alerts so you don't have to keep checking.
+          - list [ref=f1e39]:
+            - listitem [ref=f1e40]: Rate comparison
+            - listitem [ref=f1e41]: Fee breakdown
+            - listitem [ref=f1e42]: Target-rate alerts
+          - link "View case study" [ref=f1e43] [cursor=pointer]:
+            - /url: ../bestrate/
+      - article [ref=f1e46]:
+        - generic [ref=f1e47]:
+          - paragraph [ref=f1e48]:
+            - generic [ref=f1e49]: Android app · Team project
+          - heading "Codu" [level=2] [ref=f1e50]
+          - paragraph [ref=f1e51]: Learn to code. Play to progress.
+          - paragraph [ref=f1e52]: A beginner-friendly coding app that turns practice into levels, rewards and quiz duels. Learn Python, C++, JavaScript or Java, then put your skills to the test against a friend.
+          - list [ref=f1e53]:
+            - listitem [ref=f1e54]: Levels and badges
+            - listitem [ref=f1e55]: Quiz duels
+            - listitem [ref=f1e56]: Friends and leaderboard
+          - link "View case study" [ref=f1e57] [cursor=pointer]:
+            - /url: ../codu/
+  - contentinfo [ref=f1e60]:
+    - paragraph [ref=f1e61]: Jocelyne
+    - navigation "Social" [ref=f1e62]:
+      - link "LinkedIn" [ref=f1e63] [cursor=pointer]:
+        - /url: "#"
+      - link "Dribbble" [ref=f1e64] [cursor=pointer]:
+        - /url: "#"
+      - link "Behance" [ref=f1e65] [cursor=pointer]:
+        - /url: "#"
+    - paragraph [ref=f1e66]: © 2026 Jocelyne

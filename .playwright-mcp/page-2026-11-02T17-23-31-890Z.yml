@@ -1,0 +1,391 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [aria-hidden]:
+    - generic: View
+  - banner [ref=f1e3]:
+    - link "Jocelyne" [ref=f1e4] [cursor=pointer]:
+      - /url: "#top"
+    - navigation "Main" [ref=f1e5]:
+      - link "Projects" [ref=f1e6] [cursor=pointer]:
+        - /url: "#work"
+      - link "About" [ref=f1e7] [cursor=pointer]:
+        - /url: "#about"
+      - link "Contact" [ref=f1e8] [cursor=pointer]:
+        - /url: "#contact"
+    - button "Resume" [ref=f1e9] [cursor=pointer]
+    - link "Get in touch" [ref=f1e10] [cursor=pointer]:
+      - /url: "#contact"
+  - main [ref=f1e11]:
+    - generic [ref=f1e12]:
+      - heading [level=1] [ref=f1e14]:
+        - generic [ref=f1e16]:
+          - text: Hi, I'm
+          - emphasis [ref=f1e17]: Jocelyne
+          - text: .
+        - emphasis [ref=f1e19]: UI/UX Designer
+      - figure [ref=f1e20]:
+        - img "Jocelyne smiling, in a soft pink cardigan" [ref=f1e21]
+      - paragraph [ref=f1e22]: Open to internships
+      - generic [ref=f1e24]:
+        - paragraph [ref=f1e25]: I enjoy designing and building websites and mobile apps that feel simple and easy to use.
+        - link "Get in touch" [ref=f1e27] [cursor=pointer]:
+          - /url: "#contact"
+      - link "Explore my work" [ref=f1e28] [cursor=pointer]:
+        - /url: "#work"
+        - text: Explore my work
+        - generic [aria-hidden] [ref=f1e29]: ↓
+      - button "Pause hover effect" [ref=f1e30] [cursor=pointer]
+    - region "How I got into UI/UX" [ref=f1e31]:
+      - paragraph [ref=f1e32]:
+        - generic [ref=f1e33]:
+          - text: Building games taught me
+          - mark [ref=f1e34]: how things work
+          - text: .
+        - generic [ref=f1e35]:
+          - text: Watching people play them made me curious about
+          - mark [ref=f1e36]: how things feel
+          - text: .
+        - generic [ref=f1e37]:
+          - text: That curiosity led me to
+          - mark [ref=f1e38]:
+            - emphasis [ref=f1e39]: UI/UX
+          - text: .
+      - list "What I'm interested in" [ref=f1e40]:
+        - listitem [ref=f1e41]: UI design
+        - listitem [ref=f1e42]: UX research
+        - listitem [ref=f1e43]: Frontend development
+        - listitem [ref=f1e44]: Website development
+        - listitem [ref=f1e45]: Mobile app design
+        - listitem [ref=f1e46]: Prototyping
+    - region [ref=f1e47]:
+      - generic [ref=f1e48]:
+        - heading [level=2] [ref=f1e49]:
+          - text: Education &
+          - emphasis [ref=f1e50]: experience
+        - generic [aria-hidden] [ref=f1e51]:
+          - generic [ref=f1e52]:
+            - generic [ref=f1e54]:
+              - generic [ref=f1e55]: "0"
+              - generic [ref=f1e56]: "1"
+              - generic [ref=f1e57]: "2"
+              - generic [ref=f1e58]: "3"
+              - generic [ref=f1e59]: "4"
+              - generic [ref=f1e60]: "5"
+              - generic [ref=f1e61]: "6"
+              - generic [ref=f1e62]: "7"
+              - generic [ref=f1e63]: "8"
+              - generic [ref=f1e64]: "9"
+            - generic [ref=f1e66]:
+              - generic [ref=f1e67]: "0"
+              - generic [ref=f1e68]: "1"
+              - generic [ref=f1e69]: "2"
+              - generic [ref=f1e70]: "3"
+              - generic [ref=f1e71]: "4"
+              - generic [ref=f1e72]: "5"
+              - generic [ref=f1e73]: "6"
+              - generic [ref=f1e74]: "7"
+              - generic [ref=f1e75]: "8"
+              - generic [ref=f1e76]: "9"
+            - generic [ref=f1e78]:
+              - generic [ref=f1e79]: "0"
+              - generic [ref=f1e80]: "1"
+              - generic [ref=f1e81]: "2"
+              - generic [ref=f1e82]: "3"
+              - generic [ref=f1e83]: "4"
+              - generic [ref=f1e84]: "5"
+              - generic [ref=f1e85]: "6"
+              - generic [ref=f1e86]: "7"
+              - generic [ref=f1e87]: "8"
+              - generic [ref=f1e88]: "9"
+            - generic [ref=f1e90]:
+              - generic [ref=f1e91]: "0"
+              - generic [ref=f1e92]: "1"
+              - generic [ref=f1e93]: "2"
+              - generic [ref=f1e94]: "3"
+              - generic [ref=f1e95]: "4"
+              - generic [ref=f1e96]: "5"
+              - generic [ref=f1e97]: "6"
+              - generic [ref=f1e98]: "7"
+              - generic [ref=f1e99]: "8"
+              - generic [ref=f1e100]: "9"
+          - paragraph [ref=f1e101]: Jul 2020 to Jul 2023
+          - generic [ref=f1e102]:
+            - generic [ref=f1e103]: "01"
+            - generic [ref=f1e104]: / 10
+      - list [ref=f1e109]:
+        - listitem [ref=f1e110]:
+          - paragraph [ref=f1e111]:
+            - generic [ref=f1e112]: Education
+            - generic [ref=f1e113]: Jul 2020 to Jul 2023
+          - heading "Natural Science" [level=3] [ref=f1e114]
+          - paragraph [ref=f1e115]: SMA Karangturi · Grade 94 / 100
+          - list [ref=f1e116]:
+            - listitem [ref=f1e117]: Top 5 highest overall score, and a member of the Student Council.
+        - listitem [ref=f1e118]:
+          - paragraph [ref=f1e119]:
+            - generic [ref=f1e120]: Education
+            - generic [ref=f1e121]: 2023 to 2027
+          - heading "Bachelor of Engineering, Digital Media Technology" [level=3] [ref=f1e122]
+          - paragraph [ref=f1e123]: Xiamen University Malaysia · Grade 3.93 / 4.00
+          - list [ref=f1e124]:
+            - listitem [ref=f1e125]: 100% International Student Merit Scholarship.
+            - listitem [ref=f1e126]: Top CGPA in Digital Media Technology, and on the Dean's List every semester.
+        - listitem [ref=f1e127]:
+          - paragraph [ref=f1e128]:
+            - generic [ref=f1e129]: Experience
+            - generic [ref=f1e130]: Jul 2024 to Jul 2025
+          - heading "Director of Club Service" [level=3] [ref=f1e131]
+          - paragraph [ref=f1e132]: Rotaract Club of Xiamen University Malaysia
+          - list [ref=f1e133]:
+            - listitem [ref=f1e134]: Led fellowship activities that built strong connections among members.
+            - listitem [ref=f1e135]: Organizing Chairperson of 4 events, including Find the Lost Star and Mystique Under the Moon.
+        - listitem [ref=f1e136]:
+          - paragraph [ref=f1e137]:
+            - generic [ref=f1e138]: Experience
+            - generic [ref=f1e139]: Oct 2024 to Nov 2024
+          - heading "Student Helper, Career Services" [level=3] [ref=f1e140]
+          - paragraph [ref=f1e141]: Xiamen University Malaysia · Part time
+        - listitem [ref=f1e142]:
+          - paragraph [ref=f1e143]:
+            - generic [ref=f1e144]: Experience
+            - generic [ref=f1e145]: Dec 2024 to Apr 2025
+          - heading "Public Relations, Encore Orientation 2025" [level=3] [ref=f1e146]
+          - paragraph [ref=f1e147]: Xiamen University Malaysia Student Council
+          - list [ref=f1e148]:
+            - listitem [ref=f1e149]: Handled publicity, marketing and sponsorship coordination.
+        - listitem [ref=f1e150]:
+          - paragraph [ref=f1e151]:
+            - generic [ref=f1e152]: Experience
+            - generic [ref=f1e153]: Mar 2025 to Mar 2026
+          - heading "Head of the Help Center" [level=3] [ref=f1e154]
+          - paragraph [ref=f1e155]: PPI Malaysia · Data & Information Systems
+          - list [ref=f1e156]:
+            - listitem [ref=f1e157]: Managed and answered inquiries through Instagram and WhatsApp.
+            - listitem [ref=f1e158]: Guided Indonesian students on scholarships, visas, universities and student life in Malaysia.
+        - listitem [ref=f1e159]:
+          - paragraph [ref=f1e160]:
+            - generic [ref=f1e161]: Experience
+            - generic [ref=f1e162]: Jun 2025 to Nov 2025
+          - heading "Head of Technical Team, D'Pickleball" [level=3] [ref=f1e163]
+          - paragraph [ref=f1e164]: XMUM Artificial Intelligence Club (MINDS)
+          - list [ref=f1e165]:
+            - listitem [ref=f1e166]: Led the technical team of a digital pickleball competition, across AI, HCI and BCI.
+            - listitem [ref=f1e167]: Developed game environments and gameplay logic in the Unity team.
+        - listitem [ref=f1e168]:
+          - paragraph [ref=f1e169]:
+            - generic [ref=f1e170]: Experience
+            - generic [ref=f1e171]: Jul 2025 to Jul 2026
+          - heading "Director of Community Services" [level=3] [ref=f1e172]
+          - paragraph [ref=f1e173]: Rotaract Club of Xiamen University Malaysia
+          - list [ref=f1e174]:
+            - listitem [ref=f1e175]: Led the Community Service Avenue, creating events aligned with Rotary's 7 Areas of Focus.
+            - listitem [ref=f1e176]: Organizing Chairperson of Harmony Hour 2.0.
+        - listitem [ref=f1e177]:
+          - paragraph [ref=f1e178]:
+            - generic [ref=f1e179]: Experience
+            - generic [ref=f1e180]: 10 Oct 2026 to 11 Oct 2026
+          - heading "Student Helper, Convocation Ceremonies" [level=3] [ref=f1e181]
+          - paragraph [ref=f1e182]: Xiamen University Malaysia
+        - listitem [ref=f1e183]:
+          - paragraph [ref=f1e184]:
+            - generic [ref=f1e185]: Experience
+            - generic [ref=f1e186]: Mar 2025 to Present
+          - heading "Student Helper, Administrative Office" [level=3] [ref=f1e187]
+          - paragraph [ref=f1e188]: Xiamen University Malaysia · Part time
+    - region [ref=f1e189]:
+      - generic [ref=f1e190]:
+        - heading [level=2] [ref=f1e191]:
+          - text: Tools I
+          - emphasis [ref=f1e192]: work with
+        - paragraph [ref=f1e193]: Everything I use to sketch and build my ideas.
+      - list "Tools and languages" [ref=f1e195]:
+        - listitem [ref=f1e196]:
+          - generic [ref=f1e197]: Figma
+          - tooltip "Figma UI design and prototypes":
+            - generic: Figma
+            - text: UI design and prototypes
+        - listitem [ref=f1e198]:
+          - generic [ref=f1e199]: Adobe Illustrator
+          - tooltip "Adobe Illustrator Icons and illustration":
+            - generic: Adobe Illustrator
+            - text: Icons and illustration
+        - listitem [ref=f1e200]:
+          - generic [ref=f1e201]: Adobe Animate
+          - tooltip "Adobe Animate 2D animation":
+            - generic: Adobe Animate
+            - text: 2D animation
+        - listitem [ref=f1e202]:
+          - generic [ref=f1e203]: Adobe Audition
+          - tooltip "Adobe Audition Sound editing":
+            - generic: Adobe Audition
+            - text: Sound editing
+        - listitem [ref=f1e204]:
+          - generic [ref=f1e205]: Canva
+          - tooltip "Canva Quick visuals and posters":
+            - generic: Canva
+            - text: Quick visuals and posters
+        - listitem [ref=f1e206]:
+          - generic [ref=f1e207]: CapCut
+          - tooltip "CapCut Video editing":
+            - generic: CapCut
+            - text: Video editing
+        - listitem [ref=f1e208]:
+          - generic [ref=f1e209]: Unity
+          - tooltip "Unity Game development":
+            - generic: Unity
+            - text: Game development
+        - listitem [ref=f1e210]:
+          - generic [ref=f1e211]: Maya
+          - tooltip "Maya 3D modelling and animation":
+            - generic: Maya
+            - text: 3D modelling and animation
+        - listitem [ref=f1e212]:
+          - generic [ref=f1e213]: Firebase
+          - tooltip "Firebase App backend and data":
+            - generic: Firebase
+            - text: App backend and data
+        - listitem [ref=f1e214]:
+          - generic [ref=f1e215]: GitHub
+          - tooltip "GitHub Version control":
+            - generic: GitHub
+            - text: Version control
+        - listitem [ref=f1e216]:
+          - generic [ref=f1e217]: Claude
+          - tooltip "Claude AI assistant":
+            - generic: Claude
+            - text: AI assistant
+        - listitem [ref=f1e218]:
+          - generic [ref=f1e219]: Codex
+          - tooltip "Codex AI coding assistant":
+            - generic: Codex
+            - text: AI coding assistant
+        - listitem [ref=f1e220]:
+          - generic [ref=f1e221]: Antigravity
+          - tooltip "Antigravity AI coding editor":
+            - generic: Antigravity
+            - text: AI coding editor
+        - listitem [ref=f1e222]:
+          - generic [ref=f1e223]: HTML
+          - tooltip "HTML Language":
+            - generic: HTML
+            - text: Language
+        - listitem [ref=f1e224]:
+          - generic [ref=f1e225]: CSS
+          - tooltip "CSS Language":
+            - generic: CSS
+            - text: Language
+        - listitem [ref=f1e226]:
+          - generic [ref=f1e227]: JavaScript
+          - tooltip "JavaScript Language":
+            - generic: JavaScript
+            - text: Language
+        - listitem [ref=f1e228]:
+          - generic [ref=f1e229]: C++
+          - tooltip "C++ Language":
+            - generic: C++
+            - text: Language
+        - listitem [ref=f1e230]:
+          - generic [ref=f1e231]: React
+          - tooltip "React Framework":
+            - generic: React
+            - text: Framework
+    - region [ref=f1e236]:
+      - heading [level=2] [ref=f1e237]:
+        - text: Featured
+        - emphasis [ref=f1e238]: projects
+      - generic [ref=f1e239]:
+        - link [ref=f1e240] [cursor=pointer]:
+          - /url: projects/kitchin/
+          - heading "Kitchin" [level=3] [ref=f1e243]
+          - paragraph [ref=f1e244]: Mobile app · Smart fridge companion that cuts food waste
+        - link [ref=f1e245] [cursor=pointer]:
+          - /url: projects/bestrate/
+          - heading "BestRate" [level=3] [ref=f1e248]
+          - paragraph [ref=f1e249]: Mobile app · Compare exchange rates, fees and target rate alerts
+        - link [ref=f1e250] [cursor=pointer]:
+          - /url: projects/codu/
+          - heading "Codu" [level=3] [ref=f1e253]
+          - paragraph [ref=f1e254]: Mobile app · Learn to code through levels, rewards and quiz duels
+        - link [ref=f1e255] [cursor=pointer]:
+          - /url: projects/fivepawns/
+          - heading "FivePawns" [level=3] [ref=f1e260]
+          - paragraph [ref=f1e261]: Website and mobile, one package · Table booking and a mahjong score calculator
+        - generic [ref=f1e262]:
+          - generic [ref=f1e264]: Coming soon
+          - heading "Next website" [level=3] [ref=f1e266]
+          - paragraph [ref=f1e267]: In progress
+    - region [ref=f1e268]:
+      - heading [level=2] [ref=f1e269]:
+        - text: Achievements
+        - emphasis [ref=f1e270]: so far
+      - list "Awards and honours" [ref=f1e280]:
+        - listitem [ref=f1e281]:
+          - button "May 2026 Dean's List, 2025/09 semester GPA 3.81" [pressed] [ref=f1e282] [cursor=pointer]:
+            - generic [ref=f1e283]: May 2026
+            - generic [ref=f1e284]: Dean's List, 2025/09 semester
+            - generic [ref=f1e285]: GPA 3.81
+        - listitem [ref=f1e286]:
+          - button "Apr 2026 Top CGPA Achiever Highest CGPA in Digital Media Technology, September 2025 semester" [ref=f1e287] [cursor=pointer]:
+            - generic [ref=f1e288]: Apr 2026
+            - generic [ref=f1e289]: Top CGPA Achiever
+            - generic [ref=f1e290]: Highest CGPA in Digital Media Technology, September 2025 semester
+        - listitem [ref=f1e291]:
+          - button "Nov 2025 Dean's List, 2025/04 semester GPA 3.95" [ref=f1e292] [cursor=pointer]:
+            - generic [ref=f1e293]: Nov 2025
+            - generic [ref=f1e294]: Dean's List, 2025/04 semester
+            - generic [ref=f1e295]: GPA 3.95
+        - listitem [ref=f1e296]:
+          - button "Oct 2025 1st Prize, Most Popular Booth Code Eternis at the RenDify DMT Student Showcase 2025, with the most votes from participants, lecturers and industry visitors" [ref=f1e297] [cursor=pointer]:
+            - generic [ref=f1e298]: Oct 2025
+            - generic [ref=f1e299]: 1st Prize, Most Popular Booth
+            - generic [ref=f1e300]: Code Eternis at the RenDify DMT Student Showcase 2025, with the most votes from participants, lecturers and industry visitors
+        - listitem [ref=f1e301]:
+          - button "Sep 2025 Best Creative Third Person Action Adventure Game Sea Vagabond, Unity 3D, team of 6, at EGDAD XMUM 2025" [ref=f1e302] [cursor=pointer]:
+            - generic [ref=f1e303]: Sep 2025
+            - generic [ref=f1e304]: Best Creative Third Person Action Adventure Game
+            - generic [ref=f1e305]: Sea Vagabond, Unity 3D, team of 6, at EGDAD XMUM 2025
+        - listitem [ref=f1e306]:
+          - button "Aug 2025 1st Place, Best Advanced and Creative 3D FPS Adventure Game Code Eternis, Unity 3D, team of 5, at GD XMUM 2025" [ref=f1e307] [cursor=pointer]:
+            - generic [ref=f1e308]: Aug 2025
+            - generic [ref=f1e309]: 1st Place, Best Advanced and Creative 3D FPS Adventure Game
+            - generic [ref=f1e310]: Code Eternis, Unity 3D, team of 5, at GD XMUM 2025
+        - listitem [ref=f1e311]:
+          - button "Mar 2025 Dean's List, 2024/09 semester GPA 3.81" [ref=f1e312] [cursor=pointer]:
+            - generic [ref=f1e313]: Mar 2025
+            - generic [ref=f1e314]: Dean's List, 2024/09 semester
+            - generic [ref=f1e315]: GPA 3.81
+    - region [ref=f1e316]:
+      - generic [ref=f1e318]:
+        - heading [level=2] [ref=f1e319]:
+          - text: Getting to
+          - emphasis [ref=f1e320]: know me
+        - paragraph [ref=f1e321]: "Now I design apps and websites the same way I used to test levels: watch real people use them, notice where they get stuck, and fix it until it feels effortless."
+    - generic "Soft skills" [ref=f1e322]:
+      - generic [ref=f1e323]:
+        - generic [ref=f1e324]: Time management
+        - generic [ref=f1e325]: Leadership
+        - generic [ref=f1e326]: Communication
+        - generic [ref=f1e327]: Adaptability
+        - generic [aria-hidden] [ref=f1e328]: Time management
+        - generic [aria-hidden] [ref=f1e329]: Leadership
+        - generic [aria-hidden] [ref=f1e330]: Communication
+        - generic [aria-hidden] [ref=f1e331]: Adaptability
+    - region [ref=f1e332]:
+      - heading [level=2] [ref=f1e333]:
+        - text: Let's make something
+        - emphasis [ref=f1e334]: people love using
+      - paragraph [ref=f1e335]: Have a project, an internship or just a question? I'd love to hear from you.
+      - link "hello@example.com" [ref=f1e336] [cursor=pointer]:
+        - /url: mailto:hello@example.com
+        - text: hello@example.com ↗
+  - contentinfo [ref=f1e337]:
+    - paragraph [ref=f1e338]: Jocelyne
+    - navigation "Social" [ref=f1e339]:
+      - link "LinkedIn" [ref=f1e340] [cursor=pointer]:
+        - /url: "#"
+      - link "Dribbble" [ref=f1e341] [cursor=pointer]:
+        - /url: "#"
+      - link "Behance" [ref=f1e342] [cursor=pointer]:
+        - /url: "#"
+    - paragraph [ref=f1e343]: © 2026 Jocelyne

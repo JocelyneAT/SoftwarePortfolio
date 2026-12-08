@@ -1,0 +1,150 @@
+- generic [active] [ref=f2e1]:
+  - link "Skip to content" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f2e3]:
+    - link "Jocelyne" [ref=f2e4] [cursor=pointer]:
+      - /url: ../../index.html
+    - navigation "Main" [ref=f2e5]:
+      - link "Projects" [ref=f2e6] [cursor=pointer]:
+        - /url: ../../index.html#work
+      - link "About" [ref=f2e7] [cursor=pointer]:
+        - /url: ../../index.html#about
+    - link "Get in touch" [ref=f2e8] [cursor=pointer]:
+      - /url: ../../index.html#contact
+  - main [ref=f2e9]:
+    - region [ref=f2e10]:
+      - link "All projects" [ref=f2e12] [cursor=pointer]:
+        - /url: ../../index.html#work
+        - generic [aria-hidden] [ref=f2e13]: ←
+        - text: All projects
+      - paragraph [ref=f2e14]: FivePawns
+      - paragraph [ref=f2e15]: Website and mobile · Semarang, Indonesia
+      - heading [level=1] [ref=f2e16]:
+        - text: Book a table.
+        - emphasis [ref=f2e17]: Bring your people.
+      - paragraph [ref=f2e18]: "A real project of mine for FivePawns, a mahjong and board-game venue in Semarang. One website that works on a laptop and a phone: book a table, count your points and tell the venue how it went."
+      - list [ref=f2e19]:
+        - listitem [ref=f2e20]: ProjectIndividual
+        - listitem [ref=f2e21]: RoleDesign and development
+        - listitem [ref=f2e22]: ToolsReact · Firebase
+        - listitem [ref=f2e23]: StatusLive, still improving
+    - region "The FivePawns homepage on a laptop and a phone" [ref=f2e24]:
+      - button "Pause" [ref=f2e29] [cursor=pointer]
+    - region [ref=f2e30]:
+      - paragraph [ref=f2e31]: 01 · What I built
+      - heading [level=2] [ref=f2e32]:
+        - text: Everything before
+        - emphasis [ref=f2e33]: and during the game.
+      - paragraph [ref=f2e34]: A venue needs more than an online storefront. FivePawns gives players one place to plan a visit, and stays useful once they sit down at the table.
+      - list [ref=f2e35]:
+        - listitem [ref=f2e36]:
+          - text: "01"
+          - heading "Book a table" [level=3] [ref=f2e37]
+          - paragraph [ref=f2e38]: Choose a time and a table, see the total, then pay by QRIS or at the venue.
+        - listitem [ref=f2e39]:
+          - text: "02"
+          - heading "Count your points" [level=3] [ref=f2e40]
+          - paragraph [ref=f2e41]: Tap the tiles in a mahjong hand and see the score, with every item explained.
+        - listitem [ref=f2e42]:
+          - text: "03"
+          - heading "Find the venue" [level=3] [ref=f2e43]
+          - paragraph [ref=f2e44]: Promotions, opening hours, directions and WhatsApp are all on the homepage.
+        - listitem [ref=f2e45]:
+          - text: "04"
+          - heading "Leave feedback" [level=3] [ref=f2e46]
+          - paragraph [ref=f2e47]: Rate the visit and send a message straight to the owner.
+    - region [ref=f2e48]:
+      - paragraph [ref=f2e49]: 02 · Booking
+      - heading [level=2] [ref=f2e50]:
+        - text: A table in
+        - emphasis [ref=f2e51]: three steps.
+      - article [ref=f2e52]:
+        - figure "Start from the homepage" [ref=f2e54]:
+          - button "Pause" [ref=f2e60] [cursor=pointer]
+        - generic [ref=f2e61]:
+          - heading "One decision at a time" [level=3] [ref=f2e62]
+          - paragraph [ref=f2e63]: Pick the hours, pick the table, then confirm. Your choices carry forward, and the total is always in view at the bottom of the screen, right next to the button.
+          - list [ref=f2e64]:
+            - listitem [ref=f2e65]:
+              - generic [ref=f2e66]: See what's free
+              - text: Available, selected and full slots each look different, so nobody books a taken table.
+            - listitem [ref=f2e67]:
+              - generic [ref=f2e68]: Pay the local way
+              - text: Scan QRIS and upload proof, or pay at the venue. Prices are in rupiah.
+            - listitem [ref=f2e69]:
+              - generic [ref=f2e70]: Stay in touch
+              - text: Google sign-in links the booking to the customer, with WhatsApp for anything else.
+    - region [ref=f2e71]:
+      - paragraph [ref=f2e72]: 03 · Count your points
+      - heading [level=2] [ref=f2e73]:
+        - text: Your hand.
+        - emphasis [ref=f2e74]: Your score.
+      - paragraph [ref=f2e75]: Counting mahjong points by hand slows a game down. Players tap the tiles they hold and the calculator does the rest, then shows where every point came from.
+      - figure "An empty hand" [ref=f2e77]:
+        - button "Pause" [ref=f2e84] [cursor=pointer]
+      - list [ref=f2e85]:
+        - listitem [ref=f2e86]:
+          - generic [ref=f2e87]: Tap, don't type
+          - text: Players choose from pictures of the real tiles. Tap one in your hand to take it back.
+        - listitem [ref=f2e88]:
+          - generic [ref=f2e89]: Explain the result
+          - text: The breakdown lists each scoring item, so the total never feels like a mystery.
+        - listitem [ref=f2e90]:
+          - generic [ref=f2e91]: Show the rules
+          - text: Hong Kong rules with a 3 faan minimum and a 10 faan limit, stated at the top.
+    - region [ref=f2e92]:
+      - paragraph [ref=f2e93]: 04 · Feedback
+      - heading [level=2] [ref=f2e94]:
+        - text: A direct line
+        - emphasis [ref=f2e95]: to the owner.
+      - article [ref=f2e96]:
+        - img "Feedback pop-up with a five-star rating, a message and a Send feedback button" [ref=f2e99]
+        - generic [ref=f2e100]:
+          - heading "Happy or not, one tap away" [level=3] [ref=f2e101]
+          - paragraph [ref=f2e102]: A feedback button sits in the menu on every page. Choose a star rating if you like, write a suggestion or complaint, and send. It opens over the page, so nobody loses their place.
+          - list [ref=f2e103]:
+            - listitem [ref=f2e104]:
+              - generic [ref=f2e105]: Straight to the dashboard
+              - text: Each message lands in the owner's own feedback tab, ready to read.
+    - region [ref=f2e106]:
+      - paragraph [ref=f2e107]: 05 · For the business
+      - heading [level=2] [ref=f2e108]:
+        - text: A place to play.
+        - emphasis [ref=f2e109]: A reason to visit.
+      - article [ref=f2e110]:
+        - img "Players gathered around a mahjong table at FivePawns" [ref=f2e112]
+        - generic [ref=f2e113]:
+          - heading "Let the venue lead" [level=3] [ref=f2e114]
+          - paragraph [ref=f2e115]: Photographs of the real space and bold blue-and-orange type give the site its own identity. Promotions sit close to the booking button, so a good offer is one tap from a reservation.
+          - list [ref=f2e116]:
+            - listitem [ref=f2e117]:
+              - generic [ref=f2e118]: Built for local customers
+              - text: Indonesian and English, with rupiah pricing and QRIS.
+            - listitem [ref=f2e119]:
+              - generic [ref=f2e120]: Tools for staff
+              - text: A separate dashboard handles the day's schedule, active sessions and payment review. The owner can change tables, prices, opening hours and website content.
+    - region [ref=f2e121]:
+      - paragraph [ref=f2e122]: Live and in use
+      - heading [level=2] [ref=f2e124]:
+        - text: Not finished,
+        - emphasis [ref=f2e125]: on purpose.
+      - paragraph [ref=f2e126]: "FivePawns is a real business, so this site keeps changing with it. It isn't final: as the owner asks for new features, I keep adding them. What you see here is where it stands today."
+    - region [ref=f2e127]:
+      - heading [level=2] [ref=f2e129]:
+        - text: See it
+        - emphasis [ref=f2e130]: in action.
+      - paragraph [ref=f2e131]: Explore the live FivePawns website, or try building a hand in the calculator.
+      - generic [ref=f2e132]:
+        - link "Visit FivePawns ↗" [ref=f2e133] [cursor=pointer]:
+          - /url: https://fivepawns-2c7d7.web.app/
+        - link "Try the calculator ↗" [ref=f2e134] [cursor=pointer]:
+          - /url: https://fivepawns-2c7d7.web.app/hitung
+      - link "Back to all projects" [ref=f2e135] [cursor=pointer]:
+        - /url: ../../index.html#work
+        - generic [aria-hidden] [ref=f2e136]: ←
+        - text: Back to all projects
+  - contentinfo [ref=f2e137]:
+    - paragraph [ref=f2e138]: Jocelyne
+    - link "Get in touch ↗" [ref=f2e139] [cursor=pointer]:
+      - /url: ../../index.html#contact
+    - paragraph [ref=f2e140]: © 2026 Jocelyne

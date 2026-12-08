@@ -1,0 +1,78 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "FivePawns" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "FivePawns" [ref=e6]
+      - navigation [ref=e7]:
+        - button "Masukan" [ref=e8] [cursor=pointer]
+        - button "Language" [ref=e10] [cursor=pointer]: EN
+  - main [ref=e11]:
+    - generic [ref=e14]:
+      - paragraph [ref=e15]: Mahjong & board game · Semarang
+      - heading "Kumpul. Kocok. Menang!" [level=1] [ref=e16]:
+        - generic [ref=e17]: Kumpul.
+        - generic [ref=e18]: Kocok.
+        - generic [ref=e19]: Menang!
+      - generic [ref=e21]:
+        - link "Booking meja →" [ref=e22] [cursor=pointer]:
+          - /url: /book
+          - text: Booking meja
+          - generic [ref=e23]: →
+        - link "Hitung Poin" [ref=e24] [cursor=pointer]:
+          - /url: /hitung
+    - generic [ref=e29]:
+      - heading "Cara booking" [level=2] [ref=e30]
+      - list [ref=e31]:
+        - listitem [ref=e32]:
+          - generic [aria-hidden] [ref=e37]: "01"
+          - heading "Pilih meja & jam" [level=3] [ref=e38]
+          - paragraph [ref=e39]: Pilih jenis meja, tanggal & jam
+        - listitem [ref=e40]:
+          - generic [aria-hidden] [ref=e45]: "02"
+          - heading "Isi data diri" [level=3] [ref=e46]
+          - paragraph [ref=e47]: Isi nama & WhatsApp
+        - listitem [ref=e48]:
+          - generic [aria-hidden] [ref=e55]: "03"
+          - heading "Bayar" [level=3] [ref=e56]
+          - paragraph [ref=e57]: Bayar via QRIS atau di tempat
+        - listitem [ref=e58]:
+          - generic [aria-hidden] [ref=e62]: "04"
+          - heading "Konfirmasi" [level=3] [ref=e63]
+          - paragraph [ref=e64]: Kirim bukti bayar ke admin.
+    - generic [ref=e65]:
+      - heading "Lokasi" [level=2] [ref=e66]
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - paragraph [ref=e74]:
+            - strong [ref=e75]: Alamat
+            - link "Second Floor, Queen City Mall, Jl. Pemuda No. 35, Semarang City, Central Java, Indonesia" [ref=e76] [cursor=pointer]:
+              - /url: https://share.google/OK7kDt4d91nBdFsjI
+          - paragraph [ref=e82]:
+            - strong [ref=e83]: Jam buka
+            - text: Setiap hari, 12:00 sampai 00:00
+          - generic [ref=e84]:
+            - link "Buka di Google Maps" [ref=e85] [cursor=pointer]:
+              - /url: https://share.google/OK7kDt4d91nBdFsjI
+            - link "Chat via WhatsApp" [ref=e89] [cursor=pointer]:
+              - /url: https://wa.me/6282322324178?text=Halo%20FivePawns!
+        - link "Buka di Google Maps" [ref=e92] [cursor=pointer]:
+          - /url: https://share.google/OK7kDt4d91nBdFsjI
+          - iframe [ref=e93]
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - heading "Ada masukan?" [level=2] [ref=e97]
+        - paragraph [ref=e98]: Ceritakan pengalamanmu kepada kami.
+      - button "Kirim masukan →" [ref=e99] [cursor=pointer]:
+        - text: Kirim masukan
+        - generic [ref=e100]: →
+  - contentinfo [ref=e101]:
+    - generic [ref=e102]:
+      - generic [ref=e104]:
+        - paragraph [ref=e105]: FivePawns
+        - paragraph [ref=e106]: Semarang, Indonesia
+      - generic [ref=e107]:
+        - link "Instagram @fivepawns.smg" [ref=e108] [cursor=pointer]:
+          - /url: https://www.instagram.com/fivepawns.smg/
+        - link "WhatsApp" [ref=e112] [cursor=pointer]:
+          - /url: https://wa.me/6282322324178?text=Halo%20FivePawns!
